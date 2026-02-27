@@ -1,6 +1,17 @@
-#userstories {
-  margin-left: 5%;
-  margin-top: 5%;
+:root {
+  --font-titulo: "Times New Roman", Times, serif;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  background-color: #eee;
+}
+h1,
+h2 {
+  font-family: var(--font-titulo);
+  text-decoration: underline;
 }
 
 .p-50 {
@@ -8,21 +19,22 @@
 }
 
 #testui {
-  margin-left: 5%;
+  background-color: #ffefaf;
 }
 
 .text-align-left {
   text-align: left;
 }
 
-input[type='text'] {
-  width: 100px;
+form {
+  max-width: 300px;
+  background-color: #fff;
 }
-
-.m-50 {
-  margin: 50px;
+.contenedor_resultado {
+  max-width: 500px;
 }
-
-.mt-200 {
-  margin-top: 200px;
+code {
+  color: red;
+  font-weight: bold;
+  background-color: #eee;
 }
